@@ -252,7 +252,8 @@ int main(void) {
         	  }
         }
     }
-}```
+}
+```
 
 The Fixed
 =========
@@ -533,6 +534,7 @@ int main(void) {
             }
         }
     }
-}```
+}
+```
 
 Hope it helps ^^
