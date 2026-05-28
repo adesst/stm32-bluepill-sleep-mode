@@ -8,13 +8,13 @@ or simply "bricked" since it got traps at the early sleep mode.
 Solution
 ========
 
-Find your STM32, mine is at (since i am using eclipse based IDE),
-Stm32CubeIDE.2.1.1 
-$ pwd
+Find your STM32, mine is at (since i am using eclipse based IDE), Stm32CubeIDE.2.1.1
+
+```$ pwd
 /opt/st/stm32cubeide_2.1.1/plugins/com.st.stm32cube.ide.mcu.externaltools.cubeprogrammer.linux64_2.2.400.202601091506/tools/bin
 $ cd /opt/st/stm32cubeide_2.1.1/plugins/com.st.stm32cube.ide.mcu.externaltools.cubeprogrammer.linux64_2.2.400.202601091506/tools/bin
 $ ./STM32_Programmer_CLI -c port=SWD -e all
-
+```
 The command simple wipe everything in the Flash memory.
 
 The Code that "traps" the sleep
